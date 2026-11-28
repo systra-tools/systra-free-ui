@@ -108,6 +108,128 @@
           "type": "registry:component"
         }
       ]
+    },
+    {
+      "name": "faq-tabbed-section",
+      "type": "registry:component",
+      "title": "Faq Tabbed Section",
+      "description": "A tabbed FAQ section with animated answers.",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/faq-tabbed-section.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "fold-corner-button",
+      "type": "registry:component",
+      "title": "Fold Corner Button",
+      "description": "A button with an animated folded corner.",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/fold-corner-button.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tear-off-button",
+      "type": "registry:component",
+      "title": "Tear Off Button",
+      "description": "A playful tear-off button interaction.",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/tear-off-button.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pixel-dissolve-button",
+      "type": "registry:component",
+      "title": "Pixel Dissolve Button",
+      "description": "A pixel-dissolve hover interaction.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/pixel-dissolve-button.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "weight-build-headline",
+      "type": "registry:component",
+      "title": "Weight Build Headline",
+      "description": "An animated headline with changing font weight.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/weight-build-headline.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pulse-line-roadmap",
+      "type": "registry:component",
+      "title": "Pulse Line Roadmap",
+      "description": "An interactive animated roadmap section.",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/pulse-line-roadmap.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "dot-field-footer",
+      "type": "registry:component",
+      "title": "Dot Field Footer",
+      "description": "A large footer with a dynamic dot field.",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/systra/dot-field-footer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scroll-measure-line",
+      "type": "registry:component",
+      "title": "Scroll Measure Line",
+      "description": "An animated ruler-style scroll progress indicator.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/scroll-measure-line.tsx",
+          "type": "registry:component"
+        }
+      ]
     }
   ]
 }

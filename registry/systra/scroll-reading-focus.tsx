@@ -91,7 +91,7 @@ export function ScrollReadingFocus({ lines = LINES }: { lines?: string[] }) {
   return (
     <p
       ref={box}
-      className="max-w-2xl font-display text-[24px] font-medium leading-[1.45] tracking-tight md:text-[34px] md:leading-[1.4]"
+      className="max-w-2xl font-sans text-[24px] font-medium leading-[1.45] tracking-tight md:text-[34px] md:leading-[1.4]"
     >
       {lines.map((line, i) => (
         <span

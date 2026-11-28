@@ -341,7 +341,7 @@ function GlassPill({
     <motion.span
       /* The inline-flex belongs in the branch, otherwise it also stands next to the hidden
          and wins: narrow, all eight labels stood there instead of the four short ones. */
-      className={`absolute ${entry.pos} ${entry.small ? "inline-flex" : "hidden sm:inline-flex"} items-center gap-2 rounded-full px-3.5 py-2 font-body text-[12px] whitespace-nowrap sm:px-4 sm:py-2.5 sm:text-[13px]`}
+      className={`absolute ${entry.pos} ${entry.small ? "inline-flex" : "hidden sm:inline-flex"} items-center gap-2 rounded-full px-3.5 py-2 font-sans text-[12px] whitespace-nowrap sm:px-4 sm:py-2.5 sm:text-[13px]`}
       style={{
         color: INK,
         background: "rgba(255,255,255,0.72)",
@@ -384,7 +384,7 @@ export function DriftingParticleCloudHero() {
           initial={reduced ? false : { opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease }}
-          className="inline-flex items-center gap-2 rounded-[5px] px-3.5 py-1.5 font-body text-[11.5px] font-medium uppercase tracking-[0.16em]"
+          className="inline-flex items-center gap-2 rounded-[5px] px-3.5 py-1.5 font-sans text-[11.5px] font-medium uppercase tracking-[0.16em]"
           style={{ background: "#f1f4f9", color: MUTED }}
         >
           <span className="h-1.5 w-1.5 rounded-full" style={{ background: ACCENT }} aria-hidden />
@@ -392,7 +392,7 @@ export function DriftingParticleCloudHero() {
         </motion.span>
 
         {/* Line by line: the sentence builds instead of being there at once. */}
-        <h1 className="mt-7 font-display text-[42px] leading-[1.04] font-medium tracking-[-0.035em] md:text-[68px]">
+        <h1 className="mt-7 font-sans text-[42px] leading-[1.04] font-medium tracking-[-0.035em] md:text-[68px]">
           {HEADLINE.map((line, i) => (
             <span key={line} className="block overflow-hidden">
               <motion.span
@@ -412,7 +412,7 @@ export function DriftingParticleCloudHero() {
           initial={reduced ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.35, ease }}
-          className="mt-6 max-w-xl font-body text-[15px] leading-relaxed md:text-[16.5px]"
+          className="mt-6 max-w-xl font-sans text-[15px] leading-relaxed md:text-[16.5px]"
           style={{ color: MUTED }}
         >
           We connect your documents, your product data and your inbox, then make the answers
@@ -427,7 +427,7 @@ export function DriftingParticleCloudHero() {
         >
           <a
             href="#start"
-            className="group inline-flex items-center gap-2 rounded-[8px] px-5 py-3 font-body text-[13.5px] font-medium text-white transition-opacity hover:opacity-90"
+            className="group inline-flex items-center gap-2 rounded-[8px] px-5 py-3 font-sans text-[13.5px] font-medium text-white transition-opacity hover:opacity-90"
             style={{ background: INK }}
           >
             Book a walkthrough
@@ -438,7 +438,7 @@ export function DriftingParticleCloudHero() {
           </a>
           <a
             href="#cases"
-            className="inline-flex items-center rounded-[8px] px-5 py-3 font-body text-[13.5px] font-medium transition-colors"
+            className="inline-flex items-center rounded-[8px] px-5 py-3 font-sans text-[13.5px] font-medium transition-colors"
             style={{ color: MUTED }}
           >
             See how it reads a contract
