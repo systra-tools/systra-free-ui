@@ -1,0 +1,113 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "systra",
+  "homepage": "https://systra.tools/",
+  "items": [
+    {
+      "name": "drifting-particle-cloud-hero",
+      "type": "registry:component",
+      "title": "Drifting Particle Cloud Hero",
+      "description": "A cinematic animated particle-cloud hero for AI and SaaS landing pages.",
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/drifting-particle-cloud-hero.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "masked-word-rise",
+      "type": "registry:component",
+      "title": "Masked Word Rise",
+      "description": "A masked, word-by-word typography reveal.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/masked-word-rise.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "slice-rise-type",
+      "type": "registry:component",
+      "title": "Slice Rise Type",
+      "description": "A staggered letter reveal animation.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/slice-rise-type.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tracking-tighten",
+      "type": "registry:component",
+      "title": "Tracking Tighten",
+      "description": "Animated letter spacing and text reveal.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/tracking-tighten.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scroll-reading-focus",
+      "type": "registry:component",
+      "title": "Scroll Reading Focus",
+      "description": "A scroll-driven reading focus effect.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/scroll-reading-focus.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "reading-progress-line",
+      "type": "registry:component",
+      "title": "Reading Progress Line",
+      "description": "A compact scroll progress indicator.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/reading-progress-line.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "scroll-progress-dots",
+      "type": "registry:component",
+      "title": "Scroll Progress Dots",
+      "description": "A scroll progress indicator with animated dots.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/scroll-progress-dots.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}
