@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reading-progress-line",
+  "title": "Reading Progress Line",
+  "description": "A compact scroll progress indicator.",
+  "dependencies": [
+    "framer-motion"
+  ],
+  "files": [
+    {
+      "path": "registry/systra/reading-progress-line.tsx",
+      "content": "\"use client\";\n\nimport { motion, useScroll } from \"framer-motion\";\nimport type { RefObject } from \"react\";\n\ntype Props = {\n  containerRef?: RefObject<HTMLElement | null>;\n  className?: string;\n};\n\nexport function ReadingProgressLine({ containerRef, className = \"\" }: Props) {\n  const { scrollYProgress } = useScroll(containerRef ? { container: containerRef } : undefined);\n  /* Sticky in container mode, so the line stays at the top while scrolling\n     (absolute would scroll away with the content). */\n  const positionClass = containerRef ? \"sticky\" : \"fixed\";\n  return (\n    <motion.div\n      aria-hidden\n      style={{ scaleX: scrollYProgress }}\n      className={\n        positionClass + \" left-0 top-0 z-50 h-[2px] w-full origin-left bg-neutral-900 \" + className\n      }\n    />\n  );\n}",
+      "type": "registry:component"
+    }
+  ],
+  "type": "registry:component"
+}

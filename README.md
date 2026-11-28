@@ -1,27 +1,72 @@
+<div align="center">
+
 # Systra Free UI
 
-Hand-designed React and Tailwind components for developers and AI coding tools.
+**Your AI can code. Now give it taste.**
 
-**Private release candidate.** Not yet released. License terms and the final selection must be approved before any public release. This repository contains only a manually selected subset of components marked free in the Systra Tools source catalog at the time of preparation. The original product repository and premium code are not included.
+15 hand-designed React and Tailwind components. Animated, copy-ready, and installable with the shadcn CLI.
 
-## Installation (after release)
+[Explore Systra Tools](https://systra.tools/?utm_source=github&utm_medium=referral&utm_campaign=free_ui) · [All free components](https://systra.tools/free-components?utm_source=github&utm_medium=referral&utm_campaign=free_ui) · [MCP integration](https://systra.tools/mcp?utm_source=github&utm_medium=referral&utm_campaign=free_ui)
 
-Initialize shadcn in a React + Tailwind TypeScript project, then run:
+<img src="previews/drifting-particle-cloud-hero.gif" alt="Animated particle-cloud hero" width="720" />
 
-```sh
-npx shadcn@latest add systra-tools/systra-free-ui/masked-word-rise
-````
+</div>
 
-Import the generated component from your project's components directory. Some components use `font-display`, `font-body` or `font-mono`; define the corresponding typography utilities in your theme, or replace them with your preferred font classes. React and Tailwind are prerequisites; the registry declares motion/icon dependencies.
+> Private release candidate. Licensing and public distribution approval are pending.
 
-## Explore the full library
+## Quick start
 
-- [Free components](https://systra.tools/free-components?utm_source=github&utm_medium=referral&utm_campaign=free_ui)
-- [MCP for Claude, Cursor and Lovable](https://systra.tools/mcp?utm_source=github&utm_medium=referral&utm_campaign=free_ui)
+In a React and Tailwind TypeScript project initialized for shadcn:
 
-## Release checklist
+```bash
+npx shadcn@latest add systra-tools/systra-free-ui/fold-corner-button
+```
 
-- Review component and asset ownership; approve an explicit distribution license (not automatically MIT).
-- Test actual CLI installation in a fresh Tailwind/React project and visually review each component.
-- Freeze this curated free subset; never sync a full catalog or export premium files.
-- Only then make public, verify anonymous CLI installation and submit to the shadcn Registry Directory if appropriate.
+Private access currently requires GitHub authentication. React and Tailwind are prerequisites. The CLI installs the declared motion and icon dependencies. Import the named export from your project's configured components directory.
+
+```tsx
+import { FoldCornerButton } from "@/components/fold-corner-button"
+
+export default function Example() {
+  return <FoldCornerButton>Explore the collection</FoldCornerButton>
+}
+```
+
+## Preview
+
+<table>
+<tr><td><img src="previews/masked-word-rise.gif" alt="Masked word animation" width="360" /></td><td><img src="previews/fold-corner-button.gif" alt="Fold corner interaction" width="360" /></td></tr>
+<tr><td><b>Masked Word Rise</b></td><td><b>Fold Corner Button</b></td></tr>
+</table>
+
+## All components
+
+| Component | Install | Preview |
+|---|---|---|
+| Drifting Particle Cloud Hero | `npx shadcn@latest add systra-tools/systra-free-ui/drifting-particle-cloud-hero` | [View](previews/drifting-particle-cloud-hero.png) |
+| Masked Word Rise | `npx shadcn@latest add systra-tools/systra-free-ui/masked-word-rise` | [View](previews/masked-word-rise.png) |
+| Slice Rise Type | `npx shadcn@latest add systra-tools/systra-free-ui/slice-rise-type` | [View](previews/slice-rise-type.png) |
+| Tracking Tighten | `npx shadcn@latest add systra-tools/systra-free-ui/tracking-tighten` | [View](previews/tracking-tighten.png) |
+| Scroll Reading Focus | `npx shadcn@latest add systra-tools/systra-free-ui/scroll-reading-focus` | [View](previews/scroll-reading-focus.png) |
+| Reading Progress Line | `npx shadcn@latest add systra-tools/systra-free-ui/reading-progress-line` | [View](previews/reading-progress-line.png) |
+| Scroll Progress Dots | `npx shadcn@latest add systra-tools/systra-free-ui/scroll-progress-dots` | [View](previews/scroll-progress-dots.png) |
+| Faq Tabbed Section | `npx shadcn@latest add systra-tools/systra-free-ui/faq-tabbed-section` | [View](previews/faq-tabbed-section.png) |
+| Fold Corner Button | `npx shadcn@latest add systra-tools/systra-free-ui/fold-corner-button` | [View](previews/fold-corner-button.png) |
+| Tear Off Button | `npx shadcn@latest add systra-tools/systra-free-ui/tear-off-button` | [View](previews/tear-off-button.png) |
+| Pixel Dissolve Button | `npx shadcn@latest add systra-tools/systra-free-ui/pixel-dissolve-button` | [View](previews/pixel-dissolve-button.png) |
+| Weight Build Headline | `npx shadcn@latest add systra-tools/systra-free-ui/weight-build-headline` | [View](previews/weight-build-headline.png) |
+| Pulse Line Roadmap | `npx shadcn@latest add systra-tools/systra-free-ui/pulse-line-roadmap` | [View](previews/pulse-line-roadmap.png) |
+| Dot Field Footer | `npx shadcn@latest add systra-tools/systra-free-ui/dot-field-footer` | [View](previews/dot-field-footer.png) |
+| Scroll Measure Line | `npx shadcn@latest add systra-tools/systra-free-ui/scroll-measure-line` | [View](previews/scroll-measure-line.png) |
+
+## About Systra Tools
+
+This is a small, independent selection of the full Systra Tools library. Find more free sections and animations on our website, or connect the MCP server to your AI editor.
+
+## Compatibility
+
+Tested with React, Tailwind CSS v4, Vite and TypeScript in a separate project, installed directly through the shadcn CLI. All 15 components rendered in desktop Chromium without uncaught JavaScript errors. Font utilities use Tailwind defaults. Typography can be customized in your project. No remote image assets are required.
+
+## License
+
+Pending explicit approval. This private repository is not an open-source release. No premium components or complete product catalog are included.

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "masked-word-rise",
+  "title": "Masked Word Rise",
+  "description": "A masked, word-by-word typography reveal.",
+  "dependencies": [
+    "framer-motion"
+  ],
+  "files": [
+    {
+      "path": "registry/systra/masked-word-rise.tsx",
+      "content": "\"use client\";\n\nimport { motion, useReducedMotion } from \"framer-motion\";\n\n/* Word by word out of an edge.\n *\n * Every word sits in its own window that cuts off at the bottom, and drives\n * out of it. The difference from a fade is the edge: there is a moment where a\n * word is half there, and that is exactly what makes the sentence look built\n * rather than switched on.\n *\n * The mask is per word and not per line. With a line mask the whole line\n * arrives as a block, and a sentence of seven words then has exactly one\n * moment. This way it has seven, and the eye travels along.\n *\n * The paragraph is observed, not the individual word. That is a requirement\n * here and not a matter of style: a word waiting under its mask lies outside\n * the visible area of its window. Tie the entrance to the word itself and the\n * browser reports \"out of frame\", the entrance never starts, and the line\n * stays empty forever.\n */\n\nconst EASE = [0.22, 1, 0.36, 1] as const;\n\nexport function MaskedWordRise({ text, className }: { text: string; className?: string }) {\n  const reduce = useReducedMotion();\n  const words = text.split(\" \");\n\n  return (\n    <motion.p\n      className={className}\n      aria-label={text}\n      initial={reduce ? false : \"closed\"}\n      whileInView=\"open\"\n      viewport={{ once: true, margin: \"-15%\" }}\n    >\n      {words.map((word, i) => (\n        <span\n          key={`${word}-${i}`}\n          aria-hidden\n          /* The window needs some slack at the bottom, otherwise it cuts off\n             descenders while the movement runs. The negative margin pulls the\n             line back together afterwards. */\n          className=\"mr-[0.25em] inline-flex overflow-hidden pb-[0.12em] align-bottom\"\n          style={{ marginBottom: \"-0.12em\" }}\n        >\n          <motion.span\n            className=\"inline-block\"\n            variants={{ closed: { y: \"115%\" }, open: { y: \"0%\" } }}\n            transition={{ duration: 0.9, delay: i * 0.055, ease: EASE }}\n          >\n            {word}\n          </motion.span>\n        </span>\n      ))}\n    </motion.p>\n  );\n}\n\nexport default MaskedWordRise;",
+      "type": "registry:component"
+    }
+  ],
+  "type": "registry:component"
+}

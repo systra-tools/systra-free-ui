@@ -1,0 +1,6 @@
+{
+  "name": "@systra",
+  "homepage": "https://systra.tools/free-components",
+  "url": "https://raw.githubusercontent.com/systra-tools/systra-free-ui/main/public/r/{name}.json",
+  "description": "Hand-designed React and Tailwind sections, typography effects and animated UI components. A curated free collection by Systra Tools."
+}

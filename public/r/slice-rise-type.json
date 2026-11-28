@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "slice-rise-type",
+  "title": "Slice Rise Type",
+  "description": "A staggered letter reveal animation.",
+  "dependencies": [
+    "framer-motion"
+  ],
+  "files": [
+    {
+      "path": "registry/systra/slice-rise-type.tsx",
+      "content": "\"use client\";\n\nimport { motion, useReducedMotion } from \"framer-motion\";\n\n/* Every letter drives out of its own slot, and not in order.\n *\n * The order is shuffled, not left to right. Left to right reads as a\n * typewriter, and that already exists. Shuffled, you see a word forming out of\n * its parts instead.\n *\n * The shuffle comes from a calculation and not from Math.random: the server\n * renders the same page as the browser, and two different random numbers in\n * the same place would be a mismatch React reports on hydration.\n *\n * The trigger sits on the paragraph. The letters wait under their slots and\n * are out of frame for the browser there; with their own trigger not one of\n * them would ever come out.\n */\n\nconst EASE = [0.22, 1, 0.36, 1] as const;\n\n/* Spreads the indices evenly across the run time without neighbours arriving\n   one after another. The factor is coprime to the usual lengths, so the\n   sequence hits every position exactly once. */\nfunction offset(i: number, length: number): number {\n  return ((i * 7) % Math.max(1, length)) / Math.max(1, length);\n}\n\nexport function SliceRiseType({ text, className }: { text: string; className?: string }) {\n  const reduce = useReducedMotion();\n  const chars = Array.from(text);\n  /* Grouped by words, and every word holds its lines together. Each letter is\n     its own element and the browser is allowed to break between them: without\n     this bracket a narrow column left \"ign\" at the end of one line and \"ore.\"\n     below it. */\n  const words: { ch: string; i: number }[][] = [[]];\n  chars.forEach((ch, i) => {\n    if (ch === \" \") words.push([]);\n    else words[words.length - 1].push({ ch, i });\n  });\n\n  return (\n    <motion.p\n      className={className}\n      aria-label={text}\n      initial={reduce ? false : \"closed\"}\n      whileInView=\"open\"\n      viewport={{ once: true, margin: \"-15%\" }}\n    >\n      {words.map((word, w) => (\n        <span key={w} aria-hidden className=\"inline-block whitespace-nowrap\">\n          {w > 0 && <span>&nbsp;</span>}\n          {word.map(({ ch, i }) => (\n            <span\n              key={i}\n              className=\"inline-flex overflow-hidden pb-[0.12em] align-bottom\"\n              style={{ marginBottom: \"-0.12em\" }}\n            >\n              <motion.span\n                className=\"inline-block\"\n                variants={{ closed: { y: \"115%\" }, open: { y: \"0%\" } }}\n                transition={{\n                  duration: 0.8,\n                  delay: offset(i, chars.length) * 0.55,\n                  ease: EASE,\n                }}\n              >\n                {ch}\n              </motion.span>\n            </span>\n          ))}\n        </span>\n      ))}\n    </motion.p>\n  );\n}\n\nexport default SliceRiseType;",
+      "type": "registry:component"
+    }
+  ],
+  "type": "registry:component"
+}
