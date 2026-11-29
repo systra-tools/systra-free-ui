@@ -230,6 +230,21 @@
           "type": "registry:component"
         }
       ]
+    },
+    {
+      "name": "diagonal-review-drift",
+      "type": "registry:component",
+      "title": "Diagonal Review Drift",
+      "description": "Scroll-driven 3D testimonial cards with responsive photo layouts and a reduced-motion fallback. Includes fictional sample reviews.",
+      "dependencies": [
+        "framer-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/systra/diagonal-review-drift.tsx",
+          "type": "registry:component"
+        }
+      ]
     }
   ]
 }

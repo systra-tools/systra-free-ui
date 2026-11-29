@@ -4,7 +4,7 @@
 
 **Your AI can code. Now give it taste.**
 
-15 hand-designed React and Tailwind components. Animated, copy-ready, and installable with the shadcn CLI.
+16 hand-designed React and Tailwind components. Animated, copy-ready, and installable with the shadcn CLI.
 
 [Explore Systra Tools](https://systra.tools/?utm_source=github&utm_medium=referral&utm_campaign=free_ui) · [All free components](https://systra.tools/free-components?utm_source=github&utm_medium=referral&utm_campaign=free_ui) · [MCP integration](https://systra.tools/mcp?utm_source=github&utm_medium=referral&utm_campaign=free_ui)
 
@@ -58,6 +58,7 @@ export default function Example() {
 | Pulse Line Roadmap | `npx shadcn@latest add systra-tools/systra-free-ui/pulse-line-roadmap` | [View](previews/pulse-line-roadmap.png) |
 | Dot Field Footer | `npx shadcn@latest add systra-tools/systra-free-ui/dot-field-footer` | [View](previews/dot-field-footer.png) |
 | Scroll Measure Line | `npx shadcn@latest add systra-tools/systra-free-ui/scroll-measure-line` | [View](previews/scroll-measure-line.png) |
+| Diagonal Review Drift | `npx shadcn@latest add systra-tools/systra-free-ui/diagonal-review-drift` | [View](previews/diagonal-review-drift.png) · [Live demo](https://21st.dev/@systra-tools/components/diagonal-review-drift) |
 
 ## About Systra Tools
 
@@ -65,8 +66,8 @@ This is a small, independent selection of the full Systra Tools library. Find mo
 
 ## Compatibility
 
-Tested with React, Tailwind CSS v4, Vite and TypeScript in a separate project, installed directly through the shadcn CLI. All 15 components rendered in desktop Chromium without uncaught JavaScript errors. Font utilities use Tailwind defaults. Typography can be customized in your project. No remote image assets are required.
+Tested with React, Tailwind CSS v4, Vite and TypeScript in a separate project, installed directly through the shadcn CLI. The original 15 components rendered in desktop Chromium without uncaught JavaScript errors. Font utilities use Tailwind defaults. Typography can be customized in your project. Diagonal Review Drift requires Tailwind CSS v4 container queries and uses remote sample images from systra.tools and Google Fonts (Instrument Serif and Figtree) by default. Replace the sample review data and image URLs with your own content for production. Remote assets and third-party fonts are not included in this repository’s MIT code license. The section includes a static reduced-motion layout.
 
 ## License
 
-The 15 components and associated code in this repository are released under the [MIT License](LICENSE). The Systra Tools brand and the rest of the Systra Tools library are not licensed under MIT by this release.
+The 16 components and associated code in this repository are released under the [MIT License](LICENSE). The Systra Tools brand and the rest of the Systra Tools library are not licensed under MIT by this release.
