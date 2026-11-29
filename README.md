@@ -12,7 +12,7 @@
 
 </div>
 
-> Private release candidate. Licensing and public distribution approval are pending.
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## Quick start
 
@@ -22,7 +22,7 @@ In a React and Tailwind TypeScript project initialized for shadcn:
 npx shadcn@latest add systra-tools/systra-free-ui/fold-corner-button
 ```
 
-Private access currently requires GitHub authentication. React and Tailwind are prerequisites. The CLI installs the declared motion and icon dependencies. Import the named export from your project's configured components directory.
+No Systra account or API key is required. React and Tailwind are prerequisites. The CLI installs the declared motion and icon dependencies. Import the named export from your project's configured components directory.
 
 ```tsx
 import { FoldCornerButton } from "@/components/fold-corner-button"
@@ -69,4 +69,4 @@ Tested with React, Tailwind CSS v4, Vite and TypeScript in a separate project, i
 
 ## License
 
-Pending explicit approval. This private repository is not an open-source release. No premium components or complete product catalog are included.
+The 15 components and associated code in this repository are released under the [MIT License](LICENSE). The Systra Tools brand and the rest of the Systra Tools library are not licensed under MIT by this release.

@@ -5,8 +5,8 @@
 - [x] Authenticated GitHub CLI installation of all 15 items.
 - [x] React/Vite build and TypeScript check.
 - [x] Desktop Chromium render smoke test and captured previews.
-- [ ] Verify ownership of the selected designs and approve distribution license.
-- [ ] Add approved license, update README, publish only this repo.
+- [x] Owner approved MIT licensing for this selected collection.
+- [x] Add approved MIT license and update README; publish only this repo.
 - [ ] Verify anonymous install and generated raw JSON endpoint.
 - [ ] Submit proposed @systra entry to shadcn-ui/ui: apps/v4/registry/directory.json; run pnpm validate:registries; open PR.
 - [ ] Test mobile and reduced motion behavior if required for launch.
